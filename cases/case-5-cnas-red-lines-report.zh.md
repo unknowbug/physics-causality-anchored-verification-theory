@@ -4,7 +4,7 @@ short: PCAVT Case Study 5 — CNAS "Red Lines" Report
 domain: 国家安全 / 地缘政治 / AI 政策 / 认知战争
 mpt_tools: 三律检查、锚定率判定、虚空碰撞/锚定共振、四层异化、Δ审判（尾端向前自检）、完备性禁令、极端结论不可信定理、话语博弈公式
 date: 2026-08-16
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # 案例5：CNAS《Red Lines》报告——一份完整的四层异化结构

@@ -4,7 +4,7 @@ short: PCAVT Case Study 4 — Government Ban Backfires for Anthropic
 domain: 科技 / 地缘政治 / 市场 / 权力动力学
 mpt_tools: B2规则滥用、B1反向信号、三律联合运作、权力腐化动力学、权责对等、A层检验
 date: 2026-06-26
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # 案例4：Anthropic被政府封杀反超OpenAI——"国家安全威胁"成最强广告

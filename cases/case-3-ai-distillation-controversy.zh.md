@@ -4,7 +4,7 @@ short: PCAVT Case Study 3 — AI Distillation Controversy
 domain: 科技 / 地缘政治 / 认知战争
 mpt_tools: B1异化检测、不可通约性预警、三律检查、A-B-C深度解析、权责对等、五大预警扫描
 date: 2026-06-26
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # 案例3：AI蒸馏争议——当"技术"变成"罪名"

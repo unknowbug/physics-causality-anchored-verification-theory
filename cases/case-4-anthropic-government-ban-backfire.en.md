@@ -4,7 +4,7 @@ short: PCAVT Case Study 4 — Government Ban Backfires for Anthropic
 domain: Technology / Geopolitics / Market / Power Dynamics
 mpt_tools: B2 Rule Abuse, B1 Reverse Signal, Joint Operation (Three-Law), Power Corrosion Dynamics, Power-Responsibility Parity, A-Level Verification
 date: 2026-06-26
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # Case 4: Anthropic Government Ban Backfires, Surpassing OpenAI — "National Security Threat" Becomes the Best Advertisement

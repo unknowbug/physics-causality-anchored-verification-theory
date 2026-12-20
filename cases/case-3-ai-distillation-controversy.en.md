@@ -4,7 +4,7 @@ short: PCAVT Case Study 3 — AI Distillation Controversy
 domain: Technology / Geopolitics / Cognitive Warfare
 mpt_tools: B1 Alienation Detection, Incommensurability Warning, Three-Law Check, A-B-C Deep Analysis, Power-Responsibility Parity, Five-Warning Scan
 date: 2026-06-26
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # Case 3: The AI Distillation Controversy — When "Technology" Becomes "Crime"

@@ -5,7 +5,7 @@ domain: Artificial Intelligence / Labor / Social Organization
 pca_version: v5
 mpt_tools: C1/C2 Dynamics, Practice-Detachment Warning, First Law Review, B1 Alienation Detection
 date: 2026-06-24
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # Case Study 2: Claude Tag and the "AI Coworker" — A Qualitative Shift in C1/C2

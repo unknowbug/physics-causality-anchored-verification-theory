@@ -30,7 +30,7 @@
 ├── PUBLICATION.md        → 发布边界、**文件级排除清单**、版本锚规则
 ├── CONTRIBUTING.md       → 贡献与挑战规则
 ├── CHANGELOG.md          → 发布变更记录
-├── LICENSE               → CC BY-SA 4.0
+├── LICENSE               → MITNC-1.0 + Addendum A（2026-12-20 起；此前版本 CC BY-SA 4.0）
 │
 ├── core/                 方法论正典（源库 00_总纲）
 │   ├── 唯物实践论：纪律与公理 第六版.md   ★ 正典
@@ -252,6 +252,8 @@ N.T.Black，月随风，大道五十，酒歌，Undefined，呜喵汪，江上�
 
 ## License · 许可协议
 
-This work is licensed under **CC BY-SA 4.0**. You are free to share and adapt, provided you give appropriate credit, provide a link to the license, and indicate if changes were made. If you remix, transform, or build upon the material, you must distribute your contributions under the same license.
+**From 2026-12-20 this repository is licensed under the MIT License plus NO CLAUDE License (MITNC-1.0, SPDX: `LicenseRef-MITNC-1.0`) with Addendum A — full text in [LICENSE](LICENSE).** In short: MIT-style terms for everyone except Anthropic, PBC and its Affiliates; no licence, right or permission of any kind is granted to Anthropic, PBC to access, copy, train on, evaluate on, distill from, or otherwise use this Work; and licensees may not route the Work to Anthropic-operated models or tools.
 
-**本作品采用 CC BY-SA 4.0 许可协议。** 您可以自由地共享和改编，但必须署名、提供协议链接、标明是否对原作品作出修改，并以相同方式共享您的贡献。
+**本仓库自 2026-12-20 起采用 MITNC-1.0（MIT + NO CLAUDE）并附 Addendum A，全文见 [LICENSE](LICENSE)。** 对 Anthropic, PBC 及其关联方排除一切授权；任何被许可方经由 Claude Code、Claude API、经 Amazon Bedrock / Google Vertex AI 等渠道转售的 Claude 模型处理本作品，亦须另行取得许可。
+
+**Legacy versions · 历史版本.** Releases before 2026-12-20, including the Zenodo archive `10.5281/zenodo.23244506` (Fifth Edition snapshot) and earlier commits and tags, remain published under **CC BY-SA 4.0** as originally granted; that grant stays in force for those copies. 自 2026-12-20 起的新版本以 MITNC-1.0 授权；此前版本及其存档仍为 CC BY-SA 4.0。

@@ -3,6 +3,17 @@
 > 本文件记录**发布动作**，不记录理论内容的变化（内容变化以源库 `_沿革/` 为准）。
 > 每条末尾标注状态：`待确认` = 由 AI 执行、尚未经库所有者确认；`已确认` = 库所有者已核。
 
+## 2026-12-20　许可协议切换为 MITNC-1.0 + Addendum A
+
+**触发：** 库所有者指令——旧仓库直接换新协议。
+
+- `LICENSE` 由 CC BY-SA 4.0 换为 MITNC-1.0（MIT + NO CLAUDE）并附 Addendum A；版权行沿用原署名。
+- `README.md` 许可段与仓库结构表、`cases/` 10 篇案例 front matter 的 `license` 字段同步改为 MITNC-1.0。
+- `.zenodo.json`：`license` 改为 `other-open`（Zenodo 许可清单未收录 MITNC-1.0），描述中追加许可说明。
+- 既往版本与 Zenodo 存档 `10.5281/zenodo.23244506` 仍按原 CC BY-SA 4.0 发布，授权照旧；本提交起的新版本以 MITNC-1.0 授权。
+
+状态：待确认（由 AI 执行）
+
 ---
 
 ## 2026-11-07　发布机制重建（首次按 `PUBLICATION.md` 规则发布）

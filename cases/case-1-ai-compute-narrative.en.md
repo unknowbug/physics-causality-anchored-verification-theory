@@ -5,7 +5,7 @@ domain: Technology / Finance / Cognition
 pca_version: v5
 mpt_tools: B1 Alienation Detection, Delta Analysis, Four-Quadrant Model, First Law Review
 date: 2026-06-24
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # Case Study 1: The AI Compute Narrative — A Real-Time B1 Alienation Diagnosis

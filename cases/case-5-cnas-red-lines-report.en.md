@@ -4,7 +4,7 @@ short: PCAVT Case Study 5 — CNAS "Red Lines" Report
 domain: National Security / Geopolitics / AI Policy / Cognitive Warfare
 mpt_tools: Three-Law Check, Anchoring-Rate Determination, Void Collision / Anchored Resonance, Four-Layer Alienation, Δ Trial (Tail-Forward Self-Audit), Completeness Prohibition, Extreme-Conclusion Unreliability Theorem, Discourse Game Formula
 date: 2026-08-16
-license: CC BY-SA 4.0
+license: MITNC-1.0 (LicenseRef-MITNC-1.0)
 ---
 
 # Case 5: The CNAS "Red Lines" Report — A Complete Four-Layer Alienation Structure
